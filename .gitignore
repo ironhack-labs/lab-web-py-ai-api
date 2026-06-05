@@ -1,0 +1,21 @@
+# .gitignore
+
+# ----------------------------
+# Entornos virtuales de Python
+# ----------------------------
+venv/
+env/
+
+# ----------------------------
+# Variables de entorno
+# ----------------------------
+.env
+.env.*
+
+# ----------------------------
+# Archivos temporales de Python
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
